@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA — Future of Technology</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#08090c;--card:#12151b;--white:#f5f5f7;--muted:#9298a5;--accent:#a8ff60}
+body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;border-bottom:1px solid #ffffff12;position:sticky;top:0;background:#08090ceF;z-index:10}
+.logo{font-size:27px;font-weight:900;letter-spacing:5px}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:30px;color:#b6bac4;font-size:14px}
+.links a:hover{color:var(--accent)}
+.cart{border:1px solid #ffffff30;padding:10px 18px;border-radius:30px;font-size:13px}
+.hero{min-height:620px;padding:100px 8%;display:flex;align-items:center;justify-content:space-between;gap:35px;overflow:hidden}
+.hero-text{max-width:600px}
+.tag{color:var(--accent);font-size:12px;letter-spacing:4px;margin-bottom:25px}
+h1{font-size:clamp(48px,7vw,90px);line-height:1.02;letter-spacing:-5px}
+h1 span{color:var(--accent)}
+.hero p{color:var(--muted);line-height:1.8;margin:25px 0;max-width:450px}
+.btn{display:inline-block;background:var(--accent);color:#08090c;padding:15px 25px;border-radius:30px;font-weight:bold;font-size:13px;transition:.3s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 10px 30px #a8ff6030}
+.hero-art{width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,#a8ff6030,#171d16 45%,#08090c 70%);display:grid;place-items:center;position:relative}
+.hero-art div{font-size:150px;filter:drop-shadow(0 20px 30px #a8ff6030);animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-18px) rotate(-5deg)}}
+.stats{display:flex;gap:55px;margin-top:55px}
+.stats strong{display:block;font-size:24px}
+.stats small{color:var(--muted);font-size:11px}
+.section{padding:75px 8%}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:35px}
+.section-head h2{font-size:36px;letter-spacing:-1px}
+.section-head p{color:var(--muted);font-size:13px;margin-top:10px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.product{background:var(--card);border:1px solid #ffffff10;border-radius:20px;padding:20px;transition:.3s;overflow:hidden}
+.product:hover{transform:translateY(-8px);border-color:#a8ff6055}
+.product-img{height:220px;border-radius:14px;background:linear-gradient(140deg,#222a29,#111519);display:grid;place-items:center;margin-bottom:22px}
+.product-img span{font-size:90px;filter:drop-shadow(0 15px 15px #0008)}
+.product small{color:var(--accent);letter-spacing:2px;font-size:10px}
+.product h3{font-size:21px;margin:12px 0}
+.product p{color:var(--muted);font-size:13px}
+.buy{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.buy strong{font-size:20px}
+.buy button{background:var(--accent);border:0;padding:11px 17px;border-radius:20px;font-weight:bold;cursor:pointer}
+.buy button:hover{background:white}
+.banner{margin:30px 8% 80px;padding:65px;background:linear-gradient(120deg,#1a251a,#11151a);border:1px solid #a8ff6030;border-radius:25px;text-align:center}
+.banner h2{font-size:clamp(30px,5vw,55px);margin-bottom:15px}
+.banner p{color:var(--muted);margin-bottom:25px}
+footer{padding:35px 8%;border-top:1px solid #ffffff15;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px}
+#toast{position:fixed;bottom:25px;right:25px;background:var(--accent);color:#08090c;padding:15px 22px;border-radius:12px;font-weight:bold;display:none;z-index:20}
+@media(max-width:750px){
+nav{padding:0 5%;height:65px}.links{display:none}
+.hero{padding:75px 6%;flex-direction:column;text-align:center}
+.hero p{margin:20px auto}.hero-art{width:280px;height:280px}.hero-art div{font-size:110px}
+.stats{justify-content:center;gap:25px}
+.section{padding:60px 5%}.products{grid-template-columns:1fr}
+.product-img{height:240px}.section-head h2{font-size:28px}
+.banner{margin:20px 5% 55px;padding:45px 20px}
+footer{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a class="logo" href="#">NO<span>V</span>A.</a>
+<div class="links">
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+</div>
+<a class="cart" href="#products">CART (<span id="count">0</span>)</a>
+</nav>
+
+<section class="hero" id="home">
+<div class="hero-text">
+<div class="tag">THE NEXT GENERATION IS HERE</div>
+<h1>Technology<br>Beyond <span>Limits.</span></h1>
+<p>Discover a new world of innovation. Premium technology, exceptional design and powerful performance — all in one place.</p>
+<a href="#products" class="btn">EXPLORE PRODUCTS ↗</a>
+<div class="stats">
+<div><strong>01</strong><small> FUTURE READY</small></div>
+<div><strong>100%</strong><small> PREMIUM DESIGN</small></div>
+<div><strong>24/7</strong><small> ONLINE STORE</small></div>
+</div>
+</div>
+<div class="hero-art"><div>◈</div></div>
+</section>
+
+<section class="section" id="products">
+<div class="section-head">
+<div>
+<h2>Featured Products.</h2>
+<p>Technology made extraordinary.</p>
+</div>
+</div>
+
+<div class="products">
+<div class="product">
+<div class="product-img"><span>📱</span></div>
+<small>SMARTPHONE</small>
+<h3>NOVA Phone X</h3>
+<p>Powerful performance. Stunning design.</p>
+<div class="buy"><strong>₹79,999</strong><button onclick="addCart('NOVA Phone X')">Add +</button></div>
+</div>
+
+<div class="product">
+<div class="product-img"><span>🎧</span></div>
+<small>AUDIO</small>
+<h3>NOVA Headphones</h3>
+<p>Immersive sound. Pure comfort.</p>
+<div class="buy"><strong>₹14,999</strong><button onclick="addCart('NOVA Headphones')">Add +</button></div>
+</div>
+
+<div class="product">
+<div class="product-img"><span>⌚</span></div>
+<small>SMARTWATCH</small>
+<h3>NOVA Watch Pro</h3>
+<p>Smart features. Timeless style.</p>
+<div class="buy"><strong>₹24,999</strong><button onclick="addCart('NOVA Watch Pro')">Add +</button></div>
+</div>
+</div>
+</section>
+
+<section class="banner" id="about">
+<div class="tag">WELCOME TO NOVA</div>
+<h2>Tomorrow starts today.</h2>
+<p>Explore innovation. Experience something different.</p>
+<a href="#products" class="btn">DISCOVER NOVA ↗</a>
+</section>
+
+<footer>
+<div class="logo">NO<span>V</span>A.</div>
+<div>© 2026 NOVA. All rights reserved.</div>
+<div>Designed for the future.</div>
+</footer>
+
+<div id="toast"></div>
+
+<script>
+let cart=0;
+function addCart(name){
+cart++;
+document.getElementById('count').textContent=cart;
+const toast=document.getElementById('toast');
+toast.textContent=name+' added to cart!';
+toast.style.display='block';
+clearTimeout(window.toastTimer);
+window.toastTimer=setTimeout(()=>toast.style.display='none',2000);
+}
+</script>
+</body>
+</html>
